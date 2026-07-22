@@ -1,0 +1,34 @@
+# ── Gradle ────────────────────────────────────────────────
+.gradle/
+build/
+/app/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# ── Android Studio / IntelliJ ─────────────────────────────
+.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ── Local config (rutas y claves de tu maquina) ───────────
+local.properties
+
+# ── Firma de la app (NUNCA subir) ─────────────────────────
+*.keystore
+*.jks
+keystore.properties
+
+# ── Build outputs ─────────────────────────────────────────
+*.apk
+*.aab
+*.ap_
+*.dex
+release/
+
+# ── Logs y temporales ─────────────────────────────────────
+*.log
+.navigation/
